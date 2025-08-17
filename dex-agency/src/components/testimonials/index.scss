@@ -1,0 +1,76 @@
+.testimonials {
+  padding: 5rem 2rem;
+  background: #f8f8f8;
+  text-align: center;
+
+  .title {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    position: relative;
+    animation: fadeInDown 1s ease-in-out;
+  }
+
+  .testimonials-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  .testimonial-card {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    width: 300px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeInUp 1s ease-in-out;
+
+    &:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .profile-img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 1rem;
+      animation: zoomIn 0.8s ease;
+    }
+
+    .text {
+      font-size: 1rem;
+      font-style: italic;
+      margin-bottom: 1rem;
+      color: #444;
+    }
+
+    .name {
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin: 0.2rem 0;
+    }
+
+    .role {
+      font-size: 0.9rem;
+      color: #777;
+    }
+  }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}

@@ -1,0 +1,62 @@
+.about {
+  padding: 6rem 2rem;
+  background: #111;
+  color: #fff;
+
+  .about-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 4rem;
+
+    .about-text {
+      flex: 1;
+      min-width: 280px;
+
+      h2 {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        color: #fff;
+      }
+
+      p {
+        line-height: 1.7;
+        margin-bottom: 1rem;
+        color: #ccc;
+      }
+    }
+
+    .about-image {
+      flex: 1;
+      min-width: 280px;
+      img {
+        max-width: 100%;
+        border-radius: 1rem;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+        background: rgba(255, 255, 255, 0.856);
+      }
+    }
+  }
+
+  .about-stats {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+
+    .stat {
+      text-align: center;
+      h3 {
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: #fff;
+      }
+      p {
+        color: #aaa;
+        font-size: 1rem;
+      }
+    }
+  }
+}
